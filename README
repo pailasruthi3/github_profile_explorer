@@ -1,0 +1,104 @@
+# GitHub Profile Explorer 🐙
+
+A Python-based project that uses the GitHub REST API to retrieve and explore public GitHub user profiles and repositories.
+
+## Features
+
+- Search GitHub users by username.
+- Display profile information:
+  - Username
+  - Name
+  - Bio
+  - Followers and Following
+  - Public repositories
+  - Location
+- Retrieve public repositories.
+- Display repository descriptions, stars, and forks.
+- Handle invalid usernames and API errors.
+- Handle request timeouts and connection failures.
+- Support optional GitHub token authentication through environment variables.
+
+## Technologies Used
+
+- Python
+- Requests Library
+- GitHub REST API
+- JSON
+- Exception Handling
+
+## Project Structure
+
+```text
+GitHub_Profile_Explorer/
+│
+├── main.py
+├── github_api.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## Installation
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd GitHub_Profile_Explorer
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Run the project:
+
+   ```bash
+   python main.py
+   ```
+
+5. Enter a GitHub username to explore its public profile and repositories.
+
+## Authentication
+
+The project supports optional GitHub authentication using the `GITHUB_TOKEN` environment variable.
+
+Without a token, it uses GitHub's unauthenticated public API.
+
+Never hardcode or upload personal access tokens to GitHub.
+
+## Error Handling
+
+The project handles:
+
+- 404 – User not found
+- 403 – API rate limit or access restriction
+- Request timeout
+- Connection failure
+- Users with no public repositories
+
+## Learning Outcomes
+
+Through this project, I practised:
+
+- Python functions and modules
+- API integration using Requests
+- HTTP GET requests
+- JSON data handling
+- Dictionaries and lists
+- Loops and conditional statements
+- Exception handling
+- Environment variables
+
+## Author
+
+**Paila Rani**
+
+GitHub: https://github.com/pailasruthi3
